@@ -1,0 +1,17 @@
+{
+    "failBackByZone": { "1": 2, "2": 4, "3": 6 },
+    "successForwardByZone": { "1": 0, "2": 0, "3": 0 },
+    "coinsOnSuccessByZone": { "1": 2, "2": 4, "3": 7 },
+    "coinsOnFailByZone": { "1": -1, "2": -3, "3": -6 },
+    "finalStreakNeeded": 3,
+    "wildcardCosts": {
+        "SHIELD": 4,
+        "SKIP": 4,
+        "REROLL": 3,
+        "STEAL_COINS": 5,
+        "PUSH_BACK": 5,
+        "FREEZE": 6,
+        "SWAP": 7,
+        "PASS_CARD": 4
+    }
+}

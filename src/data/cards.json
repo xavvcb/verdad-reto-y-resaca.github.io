@@ -1,0 +1,1241 @@
+[
+  { "id": "reto-001", "type": "RETO", "difficulty": 2, "text": "Enseña tus últimos buscados de Instagram." },
+  { "id": "reto-002", "type": "RETO", "difficulty": 2, "text": "Enseña el último WhatsApp que hayas enviado." },
+  { "id": "reto-003", "type": "RETO", "difficulty": 4, "text": "Dale una lamida rápida en el cuello al jugador que vaya primero." },
+  { "id": "reto-004", "type": "RETO", "difficulty": 4, "text": "Muérdele suavemente la oreja al jugador que vaya último." },
+  { "id": "reto-005", "type": "RETO", "difficulty": 3, "text": "Bebe un chupito junto al jugador que elijas." },
+  { "id": "reto-006", "type": "RETO", "difficulty": 5, "text": "Acábate la copa." },
+  { "id": "reto-007", "type": "RETO", "difficulty": 2, "text": "Enseña la última conversación que tengas archivada." },
+  { "id": "reto-008", "type": "RETO", "difficulty": 2, "text": "Muestra la nota más reciente de tu móvil." },
+  { "id": "reto-009", "type": "RETO", "difficulty": 4, "text": "Mantén contacto visual intenso con el jugador que vaya segundo durante 30 segundos." },
+  { "id": "reto-010", "type": "RETO", "difficulty": 4, "text": "Dile al jugador que vaya primero algo que te atraiga de él/ella, mirándole a los ojos." },
+  { "id": "reto-011", "type": "RETO", "difficulty": 4, "text": "Acércate al jugador que vaya último como si fueras a besarle… y detente en el último segundo." },
+  { "id": "reto-012", "type": "RETO", "difficulty": 3, "text": "Apoya tu frente con la del jugador que vaya segundo durante 15 segundos sin reírte." },
+  { "id": "reto-013", "type": "RETO", "difficulty": 3, "text": "Describe cómo sería tu cita perfecta con alguien de la mesa sin decir quién." },
+  { "id": "reto-014", "type": "RETO", "difficulty": 3, "text": "Di dos verdades y una mentira, sin revelar cuál es cuál." },
+  { "id": "reto-015", "type": "RETO", "difficulty": 3, "text": "Reparte 3 tragos como quieras." },
+  { "id": "reto-016", "type": "RETO", "difficulty": 4, "text": "Bebe tantos tragos como personas te señalen." },
+  { "id": "reto-017", "type": "RETO", "difficulty": 3, "text": "Bebe un trago por cada persona que crea que aguantarías más que ella." },
+  { "id": "reto-018", "type": "RETO", "difficulty": 4, "text": "Mezcla dos bebidas (a elección del grupo) y bebe un trago." },
+  { "id": "reto-019", "type": "RETO", "difficulty": 3, "text": "Deja que otro jugador elija tu próximo trago." },
+  { "id": "reto-020", "type": "RETO", "difficulty": 4, "text": "Cambia de sitio con alguien y bébete lo que quede en su vaso." },
+  { "id": "reto-021", "type": "RETO", "difficulty": 4, "text": "Chupito doble." },
+  { "id": "reto-022", "type": "RETO", "difficulty": 3, "text": "El último en levantar el vaso, bebe." },
+  { "id": "reto-023", "type": "RETO", "difficulty": 3, "text": "Di algo que te resulte muy atractivo de alguien sin decir su nombre." },
+  { "id": "reto-024", "type": "RETO", "difficulty": 5, "text": "El grupo decide una palabra que digas mucho sin que lo sepas. Cada vez que la digas a partir de ahora, bebes chupito." },
+
+  { "id": "verdad-001", "type": "VERDAD", "difficulty": 2, "text": "¿Con quién tendrías una cita perfecta, aunque no acabara en nada?" },
+  { "id": "verdad-002", "type": "VERDAD", "difficulty": 5, "text": "Si tuvieras que elegir a una persona de esta sala para mantener relaciones sexuales, ¿a quién sería?" },
+  { "id": "verdad-003", "type": "VERDAD", "difficulty": 4, "text": "Si tuvieras que casarte con alguien de esta sala, ¿quién sería y por qué?" },
+  { "id": "verdad-004", "type": "VERDAD", "difficulty": 4, "text": "Del 1 al 10, ¿cuánto te atrae sexualmente el jugador que vaya primero?" },
+  { "id": "verdad-005", "type": "VERDAD", "difficulty": 2, "text": "¿Qué es lo más romántico que han hecho por ti?" },
+  { "id": "verdad-006", "type": "VERDAD", "difficulty": 2, "text": "¿Cuál es tu mayor miedo?" },
+  { "id": "verdad-007", "type": "VERDAD", "difficulty": 3, "text": "¿Qué mentira te dices a ti mismo con mayor frecuencia?" },
+  { "id": "verdad-008", "type": "VERDAD", "difficulty": 3, "text": "¿Qué parte de tu personalidad te cuesta más aceptar?" },
+  { "id": "verdad-009", "type": "VERDAD", "difficulty": 2, "text": "¿Qué es lo que más te gusta de tu cuerpo?" },
+  { "id": "verdad-010", "type": "VERDAD", "difficulty": 4, "text": "¿Qué es lo que más te gusta físicamente del jugador que vaya último?" },
+  { "id": "verdad-011", "type": "VERDAD", "difficulty": 3, "text": "¿Qué es lo que más te gusta de la personalidad del jugador que vaya segundo?" },
+  { "id": "verdad-012", "type": "VERDAD", "difficulty": 3, "text": "¿Qué harías si no tuvieras miedo al fracaso?" },
+  { "id": "verdad-013", "type": "VERDAD", "difficulty": 4, "text": "¿Te ha atraído sexualmente alguien de los aquí presentes?" },
+  { "id": "verdad-014", "type": "VERDAD", "difficulty": 3, "text": "¿Quién crees que liga mejor de la sala?" },
+  { "id": "verdad-015", "type": "VERDAD", "difficulty": 3, "text": "¿Quién crees que liga peor de la sala?" },
+  { "id": "verdad-016", "type": "VERDAD", "difficulty": 3, "text": "Cuenta tu mayor arrepentimiento en una fiesta." },
+  { "id": "verdad-017", "type": "VERDAD", "difficulty": 5, "text": "¿Qué es lo más guarro que te gusta en la cama?" },
+  { "id": "verdad-018", "type": "VERDAD", "difficulty": 4, "text": "¿Qué gesto te parece más sexy sin ser sexual?" },
+  { "id": "verdad-019", "type": "VERDAD", "difficulty": 4, "text": "¿Quién crees que es la persona más atractiva de la sala?" },
+  { "id": "verdad-020", "type": "VERDAD", "difficulty": 3, "text": "¿Qué es lo que más te atrae físicamente de alguien?" },
+  { "id": "verdad-021", "type": "VERDAD", "difficulty": 5, "text": "Cuenta una fantasía oscura que no le hayas contado a nadie." },
+  { "id": "verdad-022", "type": "VERDAD", "difficulty": 3, "text": "¿Quién consideras que tiene el peor beber de la sala?" },
+  { "id": "verdad-023", "type": "VERDAD", "difficulty": 3, "text": "¿Qué te hace perder el interés muy rápido en alguien?" },
+  { "id": "verdad-024", "type": "VERDAD", "difficulty": 4, "text": "¿Qué situación te resulta especialmente excitante sin ser sexual?" },
+  { "id": "verdad-025", "type": "VERDAD", "difficulty": 4, "text": "¿Te gusta más dominar o ser dominado?" },
+  { "id": "verdad-026", "type": "VERDAD", "difficulty": 3, "text": "¿Eres más de miradas, palabras o contacto?" },
+  { "id": "verdad-027", "type": "VERDAD", "difficulty": 3, "text": "¿Quién crees que miente más cuando liga?" },
+  { "id": "verdad-028", "type": "VERDAD", "difficulty": 3, "text": "¿Quién crees que se enamora antes?" },
+  { "id": "verdad-029", "type": "VERDAD", "difficulty": 3, "text": "¿Quién suele tomar las peores decisiones cuando va borracho?" },
+  { "id": "verdad-030", "type": "VERDAD", "difficulty": 3, "text": "¿Alguna vez has bebido para olvidar a alguien?" },
+  { "id": "verdad-031", "type": "VERDAD", "difficulty": 3, "text": "¿Has sentido celos alguna vez sin tener derecho a ellos?" },
+  { "id": "verdad-032", "type": "VERDAD", "difficulty": 3, "text": "¿Has mentido alguna vez sobre lo que sentías?" },
+  { "id": "verdad-033", "type": "VERDAD", "difficulty": 3, "text": "¿A quién de esta sala no presentarías a tus padres?" },
+  { "id": "verdad-034", "type": "VERDAD", "difficulty": 3, "text": "¿A quién de esta sala presentarías a tus padres encantado?" },
+  { "id": "verdad-035", "type": "VERDAD", "difficulty": 3, "text": "¿Quién crees que no debería beber tanto?" },
+  { "id": "verdad-036", "type": "VERDAD", "difficulty": 4, "text": "¿Alguna vez te has liado con un ex?" },
+  { "id": "verdad-037", "type": "VERDAD", "difficulty": 3, "text": "¿Qué parte de tu vida sientes que no estás afrontando?" },
+  { "id": "verdad-038", "type": "VERDAD", "difficulty": 4, "text": "¿Qué herida del pasado crees que todavía te afecta?" },
+  { "id": "verdad-039", "type": "VERDAD", "difficulty": 4, "text": "¿Qué miedo crees que está dirigiendo más tus decisiones ahora mismo?" },
+
+  {
+    "id": "decision-001",
+    "type": "DECISION",
+    "difficulty": 1,
+    "text": "Microdecisión: elige.",
+    "options": [
+      { "id": "d001-a", "text": "Ganas 2 monedas", "effect": { "coins": 2 } },
+      { "id": "d001-b", "text": "Avanzas 1 casilla", "effect": { "move": 1 } },
+      { "id": "d001-c", "text": "Pierdes 1 moneda y avanzas 2", "effect": { "coins": -1, "move": 2 } }
+    ]
+  },
+  {
+    "id": "decision-002",
+    "type": "DECISION",
+    "difficulty": 2,
+    "text": "Elige al beneficiado.",
+    "options": [
+      { "id": "d002-a", "text": "Tú ganas 4 monedas", "effect": { "coins": 4 } },
+      { "id": "d002-b", "text": "Elige a alguien: gana 4 monedas", "effect": { "target": "CHOOSE_PLAYER", "coins": 4 } },
+      { "id": "d002-c", "text": "Todos ganan 2 monedas", "effect": { "target": "ALL", "coins": 2 } }
+    ]
+  },
+  {
+    "id": "decision-003",
+    "type": "DECISION",
+    "difficulty": 2,
+    "text": "¿Chill o caos?",
+    "options": [
+      { "id": "d003-a", "text": "Chill: ganas 3 monedas", "effect": { "coins": 3 } },
+      { "id": "d003-b", "text": "Caos: retrocedes 1 y ganas 6 monedas", "effect": { "move": -1, "coins": 6 } },
+      { "id": "d003-c", "text": "Velocidad: avanzas 2", "effect": { "move": 2 } }
+    ]
+  },
+  {
+    "id": "decision-004",
+    "type": "DECISION",
+    "difficulty": 3,
+    "text": "Elige a la víctima.",
+    "options": [
+      { "id": "d004-a", "text": "Un jugador retrocede 2", "effect": { "target": "CHOOSE_PLAYER", "move": -2 } },
+      { "id": "d004-b", "text": "Un jugador pierde 4 monedas", "effect": { "target": "CHOOSE_PLAYER", "coins": -4 } },
+      { "id": "d004-c", "text": "Un jugador pierde 1 turno", "effect": { "target": "CHOOSE_PLAYER", "freezeTurns": 1 } }
+    ]
+  },
+  {
+    "id": "decision-005",
+    "type": "DECISION",
+    "difficulty": 3,
+    "text": "Reparto injusto.",
+    "options": [
+      { "id": "d005-a", "text": "Tú ganas 5 monedas", "effect": { "coins": 5 } },
+      { "id": "d005-b", "text": "Elige a alguien: gana 5 monedas", "effect": { "target": "CHOOSE_PLAYER", "coins": 5 } },
+      { "id": "d005-c", "text": "Todos ganan 2 monedas", "effect": { "target": "ALL", "coins": 2 } }
+    ]
+  },
+  {
+    "id": "decision-006",
+    "type": "DECISION",
+    "difficulty": 3,
+    "text": "Tienda express.",
+    "options": [
+      { "id": "d006-a", "text": "Comprar SHIELD (-2🪙)", "effect": { "giveWildcard": { "type": "SHIELD", "count": 1, "costCoins": 2 } } },
+      { "id": "d006-b", "text": "Comprar REROLL (-2🪙)", "effect": { "giveWildcard": { "type": "REROLL", "count": 1, "costCoins": 2 } } },
+      { "id": "d006-c", "text": "No comprar: ganas 3 monedas", "effect": { "coins": 3 } }
+    ]
+  },
+  {
+    "id": "decision-007",
+    "type": "DECISION",
+    "difficulty": 3,
+    "text": "Modo ladrón.",
+    "options": [
+      { "id": "d007-a", "text": "Robas 4 monedas a alguien", "effect": { "target": "CHOOSE_PLAYER", "stealCoins": 4 } },
+      { "id": "d007-b", "text": "Robas 3 monedas y avanzas 1", "effect": { "target": "CHOOSE_PLAYER", "stealCoins": 3, "move": 1 } },
+      { "id": "d007-c", "text": "No robas: ganas 2 monedas", "effect": { "coins": 2 } }
+    ]
+  },
+  {
+    "id": "decision-008",
+    "type": "DECISION",
+    "difficulty": 3,
+    "text": "Duelo suave (con alternativas).",
+    "options": [
+      {
+        "id": "d008-a",
+        "text": "Duelo: mirada fija (ganador +2 / perdedor -2)",
+        "effect": {
+          "duel": {
+            "target": "CHOOSE_PLAYER",
+            "prompt": "Gana el que aguante más la mirada sin reírse",
+            "winMove": 2,
+            "loseMove": -2,
+            "winCoins": 2,
+            "loseCoins": -2
+          }
+        }
+      },
+      { "id": "d008-b", "text": "No duelo: ganas 4 monedas", "effect": { "coins": 4 } },
+      { "id": "d008-c", "text": "No duelo: avanzas 2", "effect": { "move": 2 } }
+    ]
+  },
+  {
+    "id": "decision-009",
+    "type": "DECISION",
+    "difficulty": 4,
+    "text": "Duelo o castigo.",
+    "options": [
+      {
+        "id": "d009-a",
+        "text": "Duelo: sin pestañear (ganador +3 / perdedor -3)",
+        "effect": {
+          "duel": {
+            "target": "CHOOSE_PLAYER",
+            "prompt": "Gana el que aguante más sin pestañear",
+            "winMove": 3,
+            "loseMove": -3,
+            "winCoins": 3,
+            "loseCoins": -3
+          }
+        }
+      },
+      { "id": "d009-b", "text": "No duelo: pierdes 5 monedas", "effect": { "coins": -5 } }
+    ]
+  },
+  {
+    "id": "decision-010",
+    "type": "DECISION",
+    "difficulty": 4,
+    "text": "Duelo alcohólico.",
+    "options": [
+      {
+        "id": "d010-a",
+        "text": "Duelo: chupitos (ganador +4 / perdedor -4)",
+        "effect": {
+          "duel": {
+            "target": "CHOOSE_PLAYER",
+            "prompt": "Gana el que más chupitos se tome",
+            "winMove": 4,
+            "loseMove": -4,
+            "winCoins": 4,
+            "loseCoins": -4
+          }
+        }
+      },
+      { "id": "d010-b", "text": "No duelo: retrocedes 2", "effect": { "move": -2 } }
+    ]
+  },
+  {
+    "id": "decision-011",
+    "type": "DECISION",
+    "difficulty": 4,
+    "text": "Duelo de resistencia.",
+    "options": [
+      {
+        "id": "d011-a",
+        "text": "Duelo: beber sin parar (ganador +3 / perdedor -3)",
+        "effect": {
+          "duel": {
+            "target": "CHOOSE_PLAYER",
+            "prompt": "Gana el que beba durante más tiempo",
+            "winMove": 3,
+            "loseMove": -3,
+            "winCoins": 5,
+            "loseCoins": -5
+          }
+        }
+      },
+      { "id": "d011-b", "text": "No duelo: ganas 5 monedas", "effect": { "coins": 5 } }
+    ]
+  },
+  {
+    "id": "decision-012",
+    "type": "DECISION",
+    "difficulty": 4,
+    "text": "Swap o soborno.",
+    "options": [
+      { "id": "d012-a", "text": "Swap con alguien", "effect": { "target": "CHOOSE_PLAYER", "swapPositions": true } },
+      { "id": "d012-b", "text": "Swap con alguien y le robas 2 monedas", "effect": { "target": "CHOOSE_PLAYER", "swapPositions": true, "stealCoins": 2 } },
+      { "id": "d012-c", "text": "No swap: ganas 3 monedas", "effect": { "coins": 3 } }
+    ]
+  },
+  {
+    "id": "decision-013",
+    "type": "DECISION",
+    "difficulty": 4,
+    "text": "Congelación selectiva.",
+    "options": [
+      { "id": "d013-a", "text": "Elige a alguien: pierde 2 turnos", "effect": { "target": "CHOOSE_PLAYER", "freezeTurns": 2 } },
+      { "id": "d013-b", "text": "Elige a alguien: pierde 1 turno y tú ganas 4 monedas", "effect": { "target": "CHOOSE_PLAYER", "freezeTurns": 1, "coins": 4 } },
+      { "id": "d013-c", "text": "Tú pierdes 1 turno y ganas 8 monedas", "effect": { "freezeTurns": 1, "coins": 8 } }
+    ]
+  },
+  {
+    "id": "decision-014",
+    "type": "DECISION",
+    "difficulty": 4,
+    "text": "Bote común: elegid.",
+    "options": [
+      { "id": "d014-a", "text": "Todos ganan 3 monedas", "effect": { "target": "ALL", "coins": 3 } },
+      { "id": "d014-b", "text": "Todos pierden 2 monedas", "effect": { "target": "ALL", "coins": -2 } },
+      { "id": "d014-c", "text": "Tú ganas 6 monedas", "effect": { "coins": 6 } }
+    ]
+  },
+  {
+    "id": "decision-015",
+    "type": "DECISION",
+    "difficulty": 5,
+    "text": "Botón rojo.",
+    "options": [
+      { "id": "d015-a", "text": "Todos pierden 3 monedas", "effect": { "target": "ALL", "coins": -3 } },
+      { "id": "d015-b", "text": "Elige a alguien: pierde 8 monedas", "effect": { "target": "CHOOSE_PLAYER", "coins": -8 } },
+      { "id": "d015-c", "text": "Tú ganas 10 monedas", "effect": { "coins": 10 } }
+    ]
+  },
+  {
+    "id": "decision-016",
+    "type": "DECISION",
+    "difficulty": 5,
+    "text": "Duelo serio.",
+    "options": [
+      {
+        "id": "d016-a",
+        "text": "Duelo: todo o nada (ganador +5 / perdedor -5)",
+        "effect": {
+          "duel": {
+            "target": "CHOOSE_PLAYER",
+            "prompt": "Gana el que aguante más la presión (vosotros decidís la prueba)",
+            "winMove": 5,
+            "loseMove": -5,
+            "winCoins": 6,
+            "loseCoins": -6
+          }
+        }
+      },
+      { "id": "d016-b", "text": "No duelo: retrocedes 3", "effect": { "move": -3 } }
+    ]
+  },
+  {
+    "id": "decision-017",
+    "type": "DECISION",
+    "difficulty": 5,
+    "text": "Atraco o compra.",
+    "options": [
+      { "id": "d017-a", "text": "Atracas: robas 7 monedas a alguien", "effect": { "target": "CHOOSE_PLAYER", "stealCoins": 7 } },
+      { "id": "d017-b", "text": "Compras SWAP (-4🪙) y ganas 1 moneda", "effect": { "giveWildcard": { "type": "SWAP", "count": 1, "costCoins": 4 }, "coins": 1 } },
+      { "id": "d017-c", "text": "Te forras limpio: ganas 8 monedas", "effect": { "coins": 8 } }
+    ]
+  },
+  {
+    "id": "decision-018",
+    "type": "DECISION",
+    "difficulty": 5,
+    "text": "Mercado VIP.",
+    "options": [
+      { "id": "d018-a", "text": "Comprar FREEZE (-3🪙)", "effect": { "giveWildcard": { "type": "FREEZE", "count": 1, "costCoins": 3 } } },
+      { "id": "d018-b", "text": "Comprar STEAL_COINS (-3🪙)", "effect": { "giveWildcard": { "type": "STEAL_COINS", "count": 1, "costCoins": 3 } } },
+      { "id": "d018-c", "text": "Comprar 2 REROLL (-4🪙)", "effect": { "giveWildcard": { "type": "REROLL", "count": 2, "costCoins": 4 } } }
+    ]
+  },
+  {
+    "id": "decision-019",
+    "type": "DECISION",
+    "difficulty": 4,
+    "text": "Subida o bajada para otro.",
+    "options": [
+      { "id": "d019-a", "text": "Elige a alguien: avanza 3", "effect": { "target": "CHOOSE_PLAYER", "move": 3 } },
+      { "id": "d019-b", "text": "Elige a alguien: retrocede 3", "effect": { "target": "CHOOSE_PLAYER", "move": -3 } },
+      { "id": "d019-c", "text": "Tú avanzas 2", "effect": { "move": 2 } }
+    ]
+  },
+  {
+    "id": "decision-020",
+    "type": "DECISION",
+    "difficulty": 3,
+    "text": "Pase caliente.",
+    "options": [
+      { "id": "d020-a", "text": "Compras 1 PASS_CARD (-3🪙)", "effect": { "giveWildcard": { "type": "PASS_CARD", "count": 1, "costCoins": 3 } } },
+      { "id": "d020-b", "text": "Le das 1 PASS_CARD gratis a alguien", "effect": { "target": "CHOOSE_PLAYER", "giveWildcard": { "type": "PASS_CARD", "count": 1 } } },
+      { "id": "d020-c", "text": "No pase: ganas 4 monedas", "effect": { "coins": 4 } }
+    ]
+  },
+
+  {
+    "id": "decision-021",
+    "type": "DECISION",
+    "difficulty": 2,
+    "text": "La casa gana: elige.",
+    "options": [
+      { "id": "d021-a", "text": "Cobras 5 monedas, pero retrocedes 1", "effect": { "coins": 5, "move": -1 } },
+      { "id": "d021-b", "text": "Avanzas 2, pero pierdes 2 monedas", "effect": { "move": 2, "coins": -2 } },
+      { "id": "d021-c", "text": "Nada de líos: ganas 3 monedas", "effect": { "coins": 3 } }
+    ]
+  },
+  {
+    "id": "decision-022",
+    "type": "DECISION",
+    "difficulty": 3,
+    "text": "Ponte una diana.",
+    "options": [
+      { "id": "d022-a", "text": "Elige a alguien: te roba 3 monedas (sí, se las das tú)", "effect": { "target": "CHOOSE_PLAYER", "coins": 3 } },
+      { "id": "d022-b", "text": "Elige a alguien: le robas 3 monedas", "effect": { "target": "CHOOSE_PLAYER", "stealCoins": 3 } },
+      { "id": "d022-c", "text": "Te escondes: pierdes 2 monedas", "effect": { "coins": -2 } }
+    ]
+  },
+  {
+    "id": "decision-023",
+    "type": "DECISION",
+    "difficulty": 3,
+    "text": "Duelo rápido o pago.",
+    "options": [
+      {
+        "id": "d023-a",
+        "text": "Duelo: pulso (ganador +2 / perdedor -2)",
+        "effect": {
+          "duel": {
+            "target": "CHOOSE_PLAYER",
+            "prompt": "Gana el que aguante más la presión (pulso)",
+            "winMove": 2,
+            "loseMove": -2,
+            "winCoins": 2,
+            "loseCoins": -2
+          }
+        }
+      },
+      { "id": "d023-b", "text": "No duelo: pierdes 4 monedas", "effect": { "coins": -4 } },
+      { "id": "d023-c", "text": "No duelo: avanzas 2", "effect": { "move": 2 } }
+    ]
+  },
+  {
+    "id": "decision-024",
+    "type": "DECISION",
+    "difficulty": 4,
+    "text": "La asamblea decide.",
+    "options": [
+      { "id": "d024-a", "text": "El grupo elige: un jugador retrocede 3", "effect": { "target": "CHOOSE_PLAYER", "move": -3 } },
+      { "id": "d024-b", "text": "El grupo elige: un jugador pierde 6 monedas", "effect": { "target": "CHOOSE_PLAYER", "coins": -6 } },
+      { "id": "d024-c", "text": "El grupo elige: un jugador gana 6 monedas", "effect": { "target": "CHOOSE_PLAYER", "coins": 6 } }
+    ]
+  },
+  {
+    "id": "decision-025",
+    "type": "DECISION",
+    "difficulty": 4,
+    "text": "Apagón selectivo.",
+    "options": [
+      { "id": "d025-a", "text": "Elige a alguien: pierde 2 turnos", "effect": { "target": "CHOOSE_PLAYER", "freezeTurns": 2 } },
+      { "id": "d025-b", "text": "Todos pierden 1 turno", "effect": { "target": "ALL", "freezeTurns": 1 } },
+      { "id": "d025-c", "text": "Tú pierdes 1 turno y ganas 10 monedas", "effect": { "freezeTurns": 1, "coins": 10 } }
+    ]
+  },
+  {
+    "id": "decision-026",
+    "type": "DECISION",
+    "difficulty": 3,
+    "text": "Bote de la vergüenza.",
+    "options": [
+      { "id": "d026-a", "text": "Todos pagan 2 monedas", "effect": { "target": "ALL", "coins": -2 } },
+      { "id": "d026-b", "text": "Solo tú pagas 4 monedas, pero avanzas 3", "effect": { "coins": -4, "move": 3 } },
+      { "id": "d026-c", "text": "Elige a alguien: paga 4 monedas", "effect": { "target": "CHOOSE_PLAYER", "coins": -4 } }
+    ]
+  },
+  {
+    "id": "decision-027",
+    "type": "DECISION",
+    "difficulty": 4,
+    "text": "Tienda ilegal.",
+    "options": [
+      { "id": "d027-a", "text": "Comprar SWAP (-4🪙)", "effect": { "giveWildcard": { "type": "SWAP", "count": 1, "costCoins": 4 } } },
+      { "id": "d027-b", "text": "Comprar FREEZE (-3🪙)", "effect": { "giveWildcard": { "type": "FREEZE", "count": 1, "costCoins": 3 } } },
+      { "id": "d027-c", "text": "Comprar PASS_CARD (-3🪙)", "effect": { "giveWildcard": { "type": "PASS_CARD", "count": 1, "costCoins": 3 } } }
+    ]
+  },
+  {
+    "id": "decision-028",
+    "type": "DECISION",
+    "difficulty": 4,
+    "text": "Duelo de risas.",
+    "options": [
+      {
+        "id": "d028-a",
+        "text": "Duelo: aguantar la mirada (ganador +3 / perdedor -3)",
+        "effect": {
+          "duel": {
+            "target": "CHOOSE_PLAYER",
+            "prompt": "Gana el que aguante más la mirada sin reírse",
+            "winMove": 3,
+            "loseMove": -3,
+            "winCoins": 3,
+            "loseCoins": -3
+          }
+        }
+      },
+      { "id": "d028-b", "text": "No duelo: elige a alguien y le robas 4 monedas", "effect": { "target": "CHOOSE_PLAYER", "stealCoins": 4 } }
+    ]
+  },
+  {
+    "id": "decision-029",
+    "type": "DECISION",
+    "difficulty": 5,
+    "text": "Duelo bestia.",
+    "options": [
+      {
+        "id": "d029-a",
+        "text": "Duelo: chupitos (ganador +5 / perdedor -5)",
+        "effect": {
+          "duel": {
+            "target": "CHOOSE_PLAYER",
+            "prompt": "Gana el que más chupitos se tome",
+            "winMove": 5,
+            "loseMove": -5,
+            "winCoins": 6,
+            "loseCoins": -6
+          }
+        }
+      },
+      { "id": "d029-b", "text": "No duelo: pierdes 8 monedas", "effect": { "coins": -8 } }
+    ]
+  },
+  {
+    "id": "decision-030",
+    "type": "DECISION",
+    "difficulty": 5,
+    "text": "La purga.",
+    "options": [
+      { "id": "d030-a", "text": "Todos pierden 2 turnos", "effect": { "target": "ALL", "freezeTurns": 2 } },
+      { "id": "d030-b", "text": "Todos pierden 4 monedas", "effect": { "target": "ALL", "coins": -4 } },
+      { "id": "d030-c", "text": "Elige a alguien: pierde 3 turnos", "effect": { "target": "CHOOSE_PLAYER", "freezeTurns": 3 } }
+    ]
+  },
+  {
+    "id": "decision-031",
+    "type": "DECISION",
+    "difficulty": 4,
+    "text": "Duelo de velocidad mental.",
+    "options": [
+      {
+        "id": "d031-a",
+        "text": "Duelo: sin pestañear (ganador +3 / perdedor -3)",
+        "effect": {
+          "duel": {
+            "target": "CHOOSE_PLAYER",
+            "prompt": "Gana el que aguante más sin pestañear",
+            "winMove": 3,
+            "loseMove": -3,
+            "winCoins": 4,
+            "loseCoins": -4
+          }
+        }
+      },
+      { "id": "d031-b", "text": "No duelo: elige a alguien y le congelas 1 turno", "effect": { "target": "CHOOSE_PLAYER", "freezeTurns": 1 } },
+      { "id": "d031-c", "text": "No duelo: ganas 6 monedas", "effect": { "coins": 6 } }
+    ]
+  },
+  {
+    "id": "decision-032",
+    "type": "DECISION",
+    "difficulty": 3,
+    "text": "El ascensor social.",
+    "options": [
+      { "id": "d032-a", "text": "Elige a alguien: avanza 2", "effect": { "target": "CHOOSE_PLAYER", "move": 2 } },
+      { "id": "d032-b", "text": "Elige a alguien: retrocede 2", "effect": { "target": "CHOOSE_PLAYER", "move": -2 } },
+      { "id": "d032-c", "text": "Todos avanzan 1", "effect": { "target": "ALL", "move": 1 } }
+    ]
+  },
+  {
+    "id": "decision-033",
+    "type": "DECISION",
+    "difficulty": 4,
+    "text": "Banquero corrupto.",
+    "options": [
+      { "id": "d033-a", "text": "Tú ganas 8 monedas, pero otro gana 4", "effect": { "coins": 8 } },
+      { "id": "d033-b", "text": "Elige a alguien: gana 7 monedas", "effect": { "target": "CHOOSE_PLAYER", "coins": 7 } },
+      { "id": "d033-c", "text": "Todos ganan 3 monedas", "effect": { "target": "ALL", "coins": 3 } }
+    ]
+  },
+  {
+    "id": "decision-034",
+    "type": "DECISION",
+    "difficulty": 5,
+    "text": "El rey del swap.",
+    "options": [
+      { "id": "d034-a", "text": "Swap con alguien y le congelas 1 turno", "effect": { "target": "CHOOSE_PLAYER", "swapPositions": true, "freezeTurns": 1 } },
+      { "id": "d034-b", "text": "Swap con alguien y le robas 3 monedas", "effect": { "target": "CHOOSE_PLAYER", "swapPositions": true, "stealCoins": 3 } },
+      { "id": "d034-c", "text": "No swap: ganas 9 monedas", "effect": { "coins": 9 } }
+    ]
+  },
+  {
+    "id": "decision-035",
+    "type": "DECISION",
+    "difficulty": 5,
+    "text": "Duelo de ruleta.",
+    "options": [
+      {
+        "id": "d035-a",
+        "text": "Duelo: prueba elegida por el grupo (ganador +4 / perdedor -4)",
+        "effect": {
+          "duel": {
+            "target": "CHOOSE_PLAYER",
+            "prompt": "Gana el que complete la prueba que elija el grupo",
+            "winMove": 4,
+            "loseMove": -4,
+            "winCoins": 6,
+            "loseCoins": -6
+          }
+        }
+      },
+      { "id": "d035-b", "text": "No duelo: el grupo elige y tú pierdes 1 turno", "effect": { "freezeTurns": 1 } }
+    ]
+  },
+  {
+    "id": "decision-036",
+    "type": "DECISION",
+    "difficulty": 4,
+    "text": "Impuesto progresivo.",
+    "options": [
+      { "id": "d036-a", "text": "Elige a alguien: te paga 5 monedas", "effect": { "target": "CHOOSE_PLAYER", "stealCoins": 5 } },
+      { "id": "d036-b", "text": "Todos pierden 2 monedas y tú ganas 2", "effect": { "coins": 2 } },
+      { "id": "d036-c", "text": "Pierdes 3 monedas y compras 1 REROLL", "effect": { "giveWildcard": { "type": "REROLL", "count": 1, "costCoins": 3 } } }
+    ]
+  },
+  {
+    "id": "decision-037",
+    "type": "DECISION",
+    "difficulty": 3,
+    "text": "Regalo caliente.",
+    "options": [
+      { "id": "d037-a", "text": "Elige a alguien: recibe 1 SKIP", "effect": { "target": "CHOOSE_PLAYER", "giveWildcard": { "type": "SKIP", "count": 1 } } },
+      { "id": "d037-b", "text": "Elige a alguien: recibe 1 SHIELD", "effect": { "target": "CHOOSE_PLAYER", "giveWildcard": { "type": "SHIELD", "count": 1 } } },
+      { "id": "d037-c", "text": "Tú recibes 1 REROLL (-2🪙)", "effect": { "giveWildcard": { "type": "REROLL", "count": 1, "costCoins": 2 } } }
+    ]
+  },
+  {
+    "id": "decision-038",
+    "type": "DECISION",
+    "difficulty": 4,
+    "text": "Cadena de favores.",
+    "options": [
+      { "id": "d038-a", "text": "Tú ganas 4 monedas", "effect": { "coins": 4 } },
+      { "id": "d038-b", "text": "Elige a alguien: retrocede 2", "effect": { "target": "CHOOSE_PLAYER", "move": -2 } },
+      { "id": "d038-c", "text": "Todos ganan 1 moneda", "effect": { "target": "ALL", "coins": 1 } }
+    ]
+  },
+  {
+    "id": "decision-039",
+    "type": "DECISION",
+    "difficulty": 5,
+    "text": "Caos total.",
+    "options": [
+      { "id": "d039-a", "text": "Todos avanzan 2", "effect": { "target": "ALL", "move": 2 } },
+      { "id": "d039-b", "text": "Todos retroceden 2", "effect": { "target": "ALL", "move": -2 } },
+      { "id": "d039-c", "text": "Elige a alguien: retrocede 5", "effect": { "target": "CHOOSE_PLAYER", "move": -5 } }
+    ]
+  },
+  {
+    "id": "decision-040",
+    "type": "DECISION",
+    "difficulty": 5,
+    "text": "Banca rota.",
+    "options": [
+      { "id": "d040-a", "text": "Tú ganas 14 monedas", "effect": { "coins": 14 } },
+      { "id": "d040-b", "text": "Elige a alguien: pierde 10 monedas", "effect": { "target": "CHOOSE_PLAYER", "coins": -10 } },
+      { "id": "d040-c", "text": "Todos ganan 5 monedas", "effect": { "target": "ALL", "coins": 5 } }
+    ]
+  },
+
+  {
+    "id": "evento-001",
+    "type": "EVENTO",
+    "difficulty": 1,
+    "text": "Todos brindan. El ultimo en levantar el vaso pierde 1 moneda.",
+    "effect": { "coins": -2 }
+  },
+  {
+    "id": "evento-002",
+    "type": "EVENTO",
+    "difficulty": 2,
+    "text": "Ronda rapida: cada uno dice un insulto gracioso. Si fallas, pierdes 1 moneda.",
+    "effect": { "coins": -2 }
+  },
+  {
+    "id": "evento-003",
+    "type": "EVENTO",
+    "difficulty": 3,
+    "text": "El grupo vota al mas probable de llegar tarde. Si eres tu, retrocede 1.",
+    "effect": { "move": -1 }
+  },
+  {
+    "id": "evento-004",
+    "type": "EVENTO",
+    "difficulty": 4,
+    "text": "Duelo rapido. Si pierdes, retrocede 2 casillas.",
+    "effect": { "move": -2 }
+  },
+  {
+    "id": "evento-005",
+    "type": "EVENTO",
+    "difficulty": 5,
+    "text": "El grupo decide un reto express. Si fallas, pierdes 3 monedas.",
+    "effect": { "coins": -6 }
+  },
+
+  {
+    "id": "evento-006",
+    "type": "EVENTO",
+    "difficulty": 2,
+    "text": "Happy hour: todos ganan 1 moneda.",
+    "effect": { "target": "ALL", "coins": 2 }
+  },
+
+  {
+    "id": "evento-duelo-001",
+    "type": "EVENTO",
+    "difficulty": 2,
+    "text": "Duelo: ¿quién se toma la mayor cantidad de chupitos?",
+    "effect": {
+      "duel": {
+        "target": "CHOOSE_PLAYER",
+        "prompt": "Gana el que más chupitos se tome",
+        "winMove": 2,
+        "loseMove": -2,
+        "winCoins": 2,
+        "loseCoins": -2
+      }
+    }
+  },
+  {
+    "id": "evento-duelo-002",
+    "type": "EVENTO",
+    "difficulty": 4,
+    "text": "Duelo: piedra, papel o tijera al mejor de 3.",
+    "effect": {
+      "duel": {
+        "target": "CHOOSE_PLAYER",
+        "prompt": "Gana el que gane 2 rondas de piedra, papel o tijera",
+        "winMove": 3,
+        "loseMove": -3,
+        "winCoins": 3,
+        "loseCoins": -3
+      }
+    }
+  },
+
+  {
+    "id": "evento-party-001",
+    "type": "EVENTO",
+    "difficulty": 3,
+    "text": "Elige a alguien para el 'impuesto de fiesta': le robas 3 monedas.",
+    "effect": { "target": "CHOOSE_PLAYER", "stealCoins": 4 }
+  },
+  {
+    "id": "evento-party-002",
+    "type": "EVENTO",
+    "difficulty": 3,
+    "text": "Cambio de sitio: intercambia tu posición con un jugador.",
+    "effect": { "target": "CHOOSE_PLAYER", "swapPositions": true }
+  },
+  {
+    "id": "evento-party-003",
+    "type": "EVENTO",
+    "difficulty": 4,
+    "text": "Hielo: elige a un jugador, pierde 2 turnos.",
+    "effect": { "target": "CHOOSE_PLAYER", "freezeTurns": 2 }
+  },
+  {
+    "id": "evento-party-004",
+    "type": "EVENTO",
+    "difficulty": 5,
+    "text": "Apagón total: todos pierden su próximo turno.",
+    "effect": { "target": "ALL", "freezeTurns": 1 }
+  },
+
+  {
+    "id": "evento-voto-001",
+    "type": "EVENTO",
+    "difficulty": 2,
+    "text": "Votación: ¿quién es el más probable de perder el móvil? El grupo elige. Pierde 4 monedas.",
+    "effect": { "target": "CHOOSE_PLAYER", "coins": -4 }
+  },
+  {
+    "id": "evento-voto-002",
+    "type": "EVENTO",
+    "difficulty": 3,
+    "text": "Votación: el más pesado de la noche. El grupo elige. Pierde 1 turno.",
+    "effect": { "target": "CHOOSE_PLAYER", "freezeTurns": 1 }
+  },
+  {
+    "id": "evento-voto-003",
+    "type": "EVENTO",
+    "difficulty": 4,
+    "text": "Votación: el 'rey del drama'. El grupo elige. Retrocede 3 casillas.",
+    "effect": { "target": "CHOOSE_PLAYER", "move": -3 }
+  },
+  {
+    "id": "evento-voto-004",
+    "type": "EVENTO",
+    "difficulty": 5,
+    "text": "Votación: el MVP de la fiesta. El grupo elige. Gana 8 monedas.",
+    "effect": { "target": "CHOOSE_PLAYER", "coins": 8 }
+  },
+
+  {
+    "id": "evento-party-005",
+    "type": "EVENTO",
+    "difficulty": 3,
+    "text": "Impuesto sorpresa: robas 5 monedas a un jugador.",
+    "effect": { "target": "CHOOSE_PLAYER", "stealCoins": 5 }
+  },
+  {
+    "id": "evento-party-006",
+    "type": "EVENTO",
+    "difficulty": 4,
+    "text": "Swap brutal: cambia tu posición con alguien. Luego el elegido pierde 2 monedas.",
+    "effect": { "target": "CHOOSE_PLAYER", "swapPositions": true, "coins": -2 }
+  },
+  {
+    "id": "evento-party-007",
+    "type": "EVENTO",
+    "difficulty": 4,
+    "text": "Congelación doble: elige a un jugador, pierde 3 turnos.",
+    "effect": { "target": "CHOOSE_PLAYER", "freezeTurns": 3 }
+  },
+  {
+    "id": "evento-party-008",
+    "type": "EVENTO",
+    "difficulty": 3,
+    "text": "Bote común: todos ganan 3 monedas.",
+    "effect": { "target": "ALL", "coins": 3 }
+  },
+
+  {
+    "id": "evento-duelo-003",
+    "type": "EVENTO",
+    "difficulty": 5,
+    "text": "Duelo: pulso/competición rápida. Ganador +4, perdedor -4.",
+    "effect": {
+      "duel": {
+        "target": "CHOOSE_PLAYER",
+        "prompt": "Gana el que aguante más la presión (pulso/competición)",
+        "winMove": 4,
+        "loseMove": -4,
+        "winCoins": 4,
+        "loseCoins": -4
+      }
+    }
+  },
+
+  {
+    "id": "evento-duelo-004",
+    "type": "EVENTO",
+    "difficulty": 2,
+    "text": "Duelo: miradas. Elegid rival.",
+    "effect": {
+      "duel": {
+        "target": "CHOOSE_PLAYER",
+        "prompt": "Gana el que aguante más la mirada sin reírse",
+        "winMove": 2,
+        "loseMove": -2,
+        "winCoins": 2,
+        "loseCoins": -2
+      }
+    }
+  },
+  {
+    "id": "evento-duelo-005",
+    "type": "EVENTO",
+    "difficulty": 3,
+    "text": "Duelo: sin pestañear. Elegid rival.",
+    "effect": {
+      "duel": {
+        "target": "CHOOSE_PLAYER",
+        "prompt": "Gana el que aguante más sin pestañear",
+        "winMove": 3,
+        "loseMove": -3,
+        "winCoins": 3,
+        "loseCoins": -3
+      }
+    }
+  },
+  {
+    "id": "evento-duelo-006",
+    "type": "EVENTO",
+    "difficulty": 3,
+    "text": "Duelo: piedra, papel o tijera (1 ronda).",
+    "effect": {
+      "duel": {
+        "target": "CHOOSE_PLAYER",
+        "prompt": "Gana el que gane la ronda de piedra, papel o tijera",
+        "winMove": 2,
+        "loseMove": -2,
+        "winCoins": 4,
+        "loseCoins": -4
+      }
+    }
+  },
+  {
+    "id": "evento-duelo-007",
+    "type": "EVENTO",
+    "difficulty": 4,
+    "text": "Duelo: resistencia. Elegid rival.",
+    "effect": {
+      "duel": {
+        "target": "CHOOSE_PLAYER",
+        "prompt": "Gana el que beba durante más tiempo",
+        "winMove": 3,
+        "loseMove": -3,
+        "winCoins": 5,
+        "loseCoins": -5
+      }
+    }
+  },
+  {
+    "id": "evento-duelo-008",
+    "type": "EVENTO",
+    "difficulty": 4,
+    "text": "Duelo: velocidad. Elegid rival.",
+    "effect": {
+      "duel": {
+        "target": "CHOOSE_PLAYER",
+        "prompt": "Gana el que termine antes un trabalenguas (3 intentos máximo)",
+        "winMove": 4,
+        "loseMove": -4,
+        "winCoins": 2,
+        "loseCoins": -2
+      }
+    }
+  },
+  {
+    "id": "evento-duelo-009",
+    "type": "EVENTO",
+    "difficulty": 4,
+    "text": "Duelo: pulso. Elegid rival.",
+    "effect": {
+      "duel": {
+        "target": "CHOOSE_PLAYER",
+        "prompt": "Gana el que gane el pulso",
+        "winMove": 4,
+        "loseMove": -4,
+        "winCoins": 4,
+        "loseCoins": -4
+      }
+    }
+  },
+  {
+    "id": "evento-duelo-010",
+    "type": "EVENTO",
+    "difficulty": 5,
+    "text": "Duelo: chupitos. Elegid rival.",
+    "effect": {
+      "duel": {
+        "target": "CHOOSE_PLAYER",
+        "prompt": "Gana el que más chupitos se tome",
+        "winMove": 5,
+        "loseMove": -5,
+        "winCoins": 6,
+        "loseCoins": -6
+      }
+    }
+  },
+  {
+    "id": "evento-duelo-011",
+    "type": "EVENTO",
+    "difficulty": 5,
+    "text": "Duelo: prueba elegida por el grupo.",
+    "effect": {
+      "duel": {
+        "target": "CHOOSE_PLAYER",
+        "prompt": "Gana el que complete la prueba que elija el grupo",
+        "winMove": 5,
+        "loseMove": -5,
+        "winCoins": 8,
+        "loseCoins": -8
+      }
+    }
+  },
+  {
+    "id": "evento-duelo-012",
+    "type": "EVENTO",
+    "difficulty": 5,
+    "text": "Duelo: todo o nada.",
+    "effect": {
+      "duel": {
+        "target": "CHOOSE_PLAYER",
+        "prompt": "Gana el que aguante más sin quejarse (30s de castigo elegido por el grupo)",
+        "winMove": 6,
+        "loseMove": -6,
+        "winCoins": 10,
+        "loseCoins": -10
+      }
+    }
+  },
+
+  {
+    "id": "economia-001",
+    "type": "ECONOMIA",
+    "difficulty": 1,
+    "text": "Billete suelto: ganas 2 monedas.",
+    "effect": { "coins": 2 }
+  },
+  {
+    "id": "economia-002",
+    "type": "ECONOMIA",
+    "difficulty": 1,
+    "text": "Propina: ganas 3 monedas.",
+    "effect": { "coins": 3 }
+  },
+  {
+    "id": "economia-003",
+    "type": "ECONOMIA",
+    "difficulty": 2,
+    "text": "Multa absurda: pierdes 2 monedas.",
+    "effect": { "coins": -2 }
+  },
+  {
+    "id": "economia-004",
+    "type": "ECONOMIA",
+    "difficulty": 2,
+    "text": "Happy hour: todos ganan 2 monedas.",
+    "effect": { "target": "ALL", "coins": 2 }
+  },
+  {
+    "id": "economia-005",
+    "type": "ECONOMIA",
+    "difficulty": 2,
+    "text": "Mercadillo barato: compra un comodín.",
+    "options": [
+      { "id": "e5-a", "text": "Comprar Escudo (-2🪙)", "effect": { "giveWildcard": { "type": "SHIELD", "count": 1, "costCoins": 2 } } },
+      { "id": "e5-b", "text": "Comprar Reroll (-2🪙)", "effect": { "giveWildcard": { "type": "REROLL", "count": 1, "costCoins": 2 } } },
+      { "id": "e5-c", "text": "Comprar Skip (-2🪙)", "effect": { "giveWildcard": { "type": "SKIP", "count": 1, "costCoins": 2 } } }
+    ]
+  },
+  {
+    "id": "economia-006",
+    "type": "ECONOMIA",
+    "difficulty": 3,
+    "text": "Impuesto a dedo: roba 3 monedas a un jugador.",
+    "effect": { "target": "CHOOSE_PLAYER", "stealCoins": 3 }
+  },
+  {
+    "id": "economia-007",
+    "type": "ECONOMIA",
+    "difficulty": 3,
+    "text": "Mercado negro: roba 5 monedas a un jugador.",
+    "effect": { "target": "CHOOSE_PLAYER", "stealCoins": 5 }
+  },
+  {
+    "id": "economia-008",
+    "type": "ECONOMIA",
+    "difficulty": 3,
+    "text": "Pago sorpresa: elige.",
+    "options": [
+      { "id": "e8-a", "text": "Pagar 3 monedas por 1 PASS_CARD", "effect": { "giveWildcard": { "type": "PASS_CARD", "count": 1, "costCoins": 3 } } },
+      { "id": "e8-b", "text": "Cobrar 4 monedas", "effect": { "coins": 4 } },
+      { "id": "e8-c", "text": "Pierdes 2 monedas", "effect": { "coins": -2 } }
+    ]
+  },
+  {
+    "id": "economia-009",
+    "type": "ECONOMIA",
+    "difficulty": 4,
+    "text": "Inversión: apuesta tu bolsillo.",
+    "options": [
+      { "id": "e9-a", "text": "Pagas 4 monedas y ganas 10", "effect": { "coins": 6 } },
+      { "id": "e9-b", "text": "No arriesgas: ganas 2 monedas", "effect": { "coins": 2 } }
+    ]
+  },
+  {
+    "id": "economia-010",
+    "type": "ECONOMIA",
+    "difficulty": 4,
+    "text": "Tienda VIP: compra un comodín fuerte.",
+    "options": [
+      { "id": "e10-a", "text": "Comprar FREEZE (-3🪙)", "effect": { "giveWildcard": { "type": "FREEZE", "count": 1, "costCoins": 3 } } },
+      { "id": "e10-b", "text": "Comprar STEAL_COINS (-3🪙)", "effect": { "giveWildcard": { "type": "STEAL_COINS", "count": 1, "costCoins": 3 } } },
+      { "id": "e10-c", "text": "Comprar SWAP (-4🪙)", "effect": { "giveWildcard": { "type": "SWAP", "count": 1, "costCoins": 4 } } }
+    ]
+  },
+  {
+    "id": "economia-011",
+    "type": "ECONOMIA",
+    "difficulty": 4,
+    "text": "Bote: todos pagan 2 monedas. (Si no puedes, pagas 0).",
+    "effect": { "target": "ALL", "coins": -2 }
+  },
+  {
+    "id": "economia-012",
+    "type": "ECONOMIA",
+    "difficulty": 4,
+    "text": "Reparto injusto: tú ganas 5 monedas, pero otro jugador gana 3.",
+    "options": [
+      { "id": "e12-a", "text": "Elige quién gana 3", "effect": { "target": "CHOOSE_PLAYER", "coins": 3 } },
+      { "id": "e12-b", "text": "Me lo quedo yo (+5)", "effect": { "coins": 5 } }
+    ]
+  },
+  {
+    "id": "economia-013",
+    "type": "ECONOMIA",
+    "difficulty": 5,
+    "text": "Atraco: roba 7 monedas a un jugador.",
+    "effect": { "target": "CHOOSE_PLAYER", "stealCoins": 7 }
+  },
+  {
+    "id": "economia-014",
+    "type": "ECONOMIA",
+    "difficulty": 5,
+    "text": "Ruleta: elige.",
+    "options": [
+      { "id": "e14-a", "text": "Ganas 12 monedas", "effect": { "coins": 12 } },
+      { "id": "e14-b", "text": "Pierdes 8 monedas", "effect": { "coins": -8 } },
+      { "id": "e14-c", "text": "Compras 2 Reroll (-4🪙)", "effect": { "giveWildcard": { "type": "REROLL", "count": 2, "costCoins": 4 } } }
+    ]
+  },
+  {
+    "id": "economia-015",
+    "type": "ECONOMIA",
+    "difficulty": 5,
+    "text": "Pagas 5 monedas y te llevas 2 comodines al azar (elige tú cuáles).",
+    "options": [
+      { "id": "e15-a", "text": "2x PASS_CARD (-5🪙)", "effect": { "giveWildcard": { "type": "PASS_CARD", "count": 2, "costCoins": 5 } } },
+      { "id": "e15-b", "text": "1x SHIELD + 1x SKIP (-5🪙)", "effect": { "giveWildcard": { "type": "SHIELD", "count": 1, "costCoins": 2 }, "coins": -3 } },
+      { "id": "e15-c", "text": "1x SWAP (-4🪙) y ganas 1 moneda", "effect": { "giveWildcard": { "type": "SWAP", "count": 1, "costCoins": 4 }, "coins": 1 } }
+    ]
+  },
+
+  {
+    "id": "sorpresa-001",
+    "type": "SORPRESA",
+    "difficulty": 1,
+    "text": "Sorpresa: el grupo elige al último en reaccionar. Pierde 2 monedas.",
+    "effect": { "target": "CHOOSE_PLAYER", "coins": -2 }
+  },
+  {
+    "id": "sorpresa-002",
+    "type": "SORPRESA",
+    "difficulty": 2,
+    "text": "Sorpresa: cambia de sitio (swap) con un jugador.",
+    "effect": { "target": "CHOOSE_PLAYER", "swapPositions": true }
+  },
+  {
+    "id": "sorpresa-003",
+    "type": "SORPRESA",
+    "difficulty": 3,
+    "text": "Sorpresa: imita a un profesor. Elige el resultado.",
+    "options": [
+      { "id": "s3-a", "text": "El grupo lo adivina: ganas 4 monedas", "effect": { "coins": 4 } },
+      { "id": "s3-b", "text": "El grupo no lo adivina: robas 3 monedas a alguien", "effect": { "target": "CHOOSE_PLAYER", "stealCoins": 3 } },
+      { "id": "s3-c", "text": "Te sale fatal: pierdes 1 turno", "effect": { "freezeTurns": 1 } }
+    ]
+  },
+  {
+    "id": "sorpresa-004",
+    "type": "SORPRESA",
+    "difficulty": 4,
+    "text": "Sorpresa: declaración dramática. El grupo decide tu destino.",
+    "options": [
+      { "id": "s4-a", "text": "Ovation: ganas 6 monedas", "effect": { "coins": 6 } },
+      { "id": "s4-b", "text": "Cringe: pierdes 5 monedas", "effect": { "coins": -5 } },
+      { "id": "s4-c", "text": "Drama queen: retrocedes 2 casillas", "effect": { "move": -2 } }
+    ]
+  },
+  {
+    "id": "sorpresa-005",
+    "type": "SORPRESA",
+    "difficulty": 5,
+    "text": "Sorpresa: el grupo elige a un jugador para recibir 1 comodín PASS_CARD gratis.",
+    "effect": { "target": "CHOOSE_PLAYER", "giveWildcard": { "type": "PASS_CARD", "count": 1 } }
+  },
+  {
+    "id": "sorpresa-006",
+    "type": "SORPRESA",
+    "difficulty": 1,
+    "text": "Sorpresa: lluvia de monedas. Todos ganan 1 moneda.",
+    "effect": { "target": "ALL", "coins": 1 }
+  },
+  {
+    "id": "sorpresa-007",
+    "type": "SORPRESA",
+    "difficulty": 2,
+    "text": "Sorpresa: impuesto relámpago. Elige a alguien y le robas 2 monedas.",
+    "effect": { "target": "CHOOSE_PLAYER", "stealCoins": 2 }
+  },
+  {
+    "id": "sorpresa-008",
+    "type": "SORPRESA",
+    "difficulty": 2,
+    "text": "Sorpresa: confusión. Elige.",
+    "options": [
+      { "id": "s8-a", "text": "Avanzas 2", "effect": { "move": 2 } },
+      { "id": "s8-b", "text": "Ganas 4 monedas", "effect": { "coins": 4 } },
+      { "id": "s8-c", "text": "Elige a alguien: retrocede 1", "effect": { "target": "CHOOSE_PLAYER", "move": -1 } }
+    ]
+  },
+  {
+    "id": "sorpresa-009",
+    "type": "SORPRESA",
+    "difficulty": 3,
+    "text": "Sorpresa: apagón parcial. Elige.",
+    "options": [
+      { "id": "s9-a", "text": "Elige a alguien: pierde 1 turno", "effect": { "target": "CHOOSE_PLAYER", "freezeTurns": 1 } },
+      { "id": "s9-b", "text": "Todos pierden 1 turno", "effect": { "target": "ALL", "freezeTurns": 1 } },
+      { "id": "s9-c", "text": "Tú pierdes 1 turno y ganas 6 monedas", "effect": { "freezeTurns": 1, "coins": 6 } }
+    ]
+  },
+  {
+    "id": "sorpresa-010",
+    "type": "SORPRESA",
+    "difficulty": 3,
+    "text": "Sorpresa: tienda flash.",
+    "options": [
+      { "id": "s10-a", "text": "Comprar REROLL (-2🪙)", "effect": { "giveWildcard": { "type": "REROLL", "count": 1, "costCoins": 2 } } },
+      { "id": "s10-b", "text": "Comprar SHIELD (-2🪙)", "effect": { "giveWildcard": { "type": "SHIELD", "count": 1, "costCoins": 2 } } },
+      { "id": "s10-c", "text": "No comprar: ganas 3 monedas", "effect": { "coins": 3 } }
+    ]
+  },
+  {
+    "id": "sorpresa-011",
+    "type": "SORPRESA",
+    "difficulty": 4,
+    "text": "Sorpresa: duelo instantáneo.",
+    "effect": {
+      "duel": {
+        "target": "CHOOSE_PLAYER",
+        "prompt": "Gana el que aguante más la mirada sin reírse",
+        "winMove": 3,
+        "loseMove": -3,
+        "winCoins": 3,
+        "loseCoins": -3
+      }
+    }
+  },
+  {
+    "id": "sorpresa-012",
+    "type": "SORPRESA",
+    "difficulty": 4,
+    "text": "Sorpresa: duelo sorpresa (bestia).",
+    "effect": {
+      "duel": {
+        "target": "CHOOSE_PLAYER",
+        "prompt": "Gana el que más chupitos se tome",
+        "winMove": 4,
+        "loseMove": -4,
+        "winCoins": 5,
+        "loseCoins": -5
+      }
+    }
+  },
+  {
+    "id": "sorpresa-013",
+    "type": "SORPRESA",
+    "difficulty": 4,
+    "text": "Sorpresa: swap salvaje.",
+    "options": [
+      { "id": "s13-a", "text": "Swap con alguien", "effect": { "target": "CHOOSE_PLAYER", "swapPositions": true } },
+      { "id": "s13-b", "text": "Swap con alguien y le robas 2 monedas", "effect": { "target": "CHOOSE_PLAYER", "swapPositions": true, "stealCoins": 2 } },
+      { "id": "s13-c", "text": "No swap: avanzas 3", "effect": { "move": 3 } }
+    ]
+  },
+  {
+    "id": "sorpresa-014",
+    "type": "SORPRESA",
+    "difficulty": 5,
+    "text": "Sorpresa: regalo envenenado.",
+    "options": [
+      { "id": "s14-a", "text": "Elige a alguien: pierde 8 monedas", "effect": { "target": "CHOOSE_PLAYER", "coins": -8 } },
+      { "id": "s14-b", "text": "Tú ganas 10 monedas", "effect": { "coins": 10 } },
+      { "id": "s14-c", "text": "Todos ganan 5 monedas", "effect": { "target": "ALL", "coins": 5 } }
+    ]
+  },
+  {
+    "id": "sorpresa-015",
+    "type": "SORPRESA",
+    "difficulty": 5,
+    "text": "Sorpresa: comodín gratis. Elige a alguien y recibe 1 SWAP.",
+    "effect": { "target": "CHOOSE_PLAYER", "giveWildcard": { "type": "SWAP", "count": 1 } }
+  }
+]
